@@ -1,5 +1,11 @@
 The WebExtension runs inside Thunderbird. It is limited due to the WebExtension policies but also very small as it is used Thunderbird as runtime.
 
+## WebExtension: How to start
+
+The menu items to open the editor is directly adjacent to the builtin message filters.
+
+Which means in the main menu it is located in "Tools -> Sieve Message Filters" while in the Burger Menu you find it in "Message Filters -> Sieve Message Filters".
+
 ## WebExtension: Change Language
 
 The WebExtension will use Thunderbird's default language.
@@ -20,8 +26,3 @@ In Thunderbird you need to open the add-on manager. Either via the burger menu o
 
 ![image](https://user-images.githubusercontent.com/53547181/84571294-61f2f700-ad60-11ea-94b9-71fe94db739e.png)
 
-## WebExtension: How to start
-
-The menu items to open the editor is directly adjacent to the builtin message filters.
-
-Which means in the main menu it is located in "Tools -> Sieve Message Filters" while in the Burger Menu you find it in "Message Filters -> Sieve Message Filters".
