@@ -1,5 +1,3 @@
-# FAQ Application
-
 The application is based upon electron. It is standalone and ships with a JavaScript runtime as well as a Chrome browser. This makes it large but also removes all dependencies. It is completely independent from Thunderbird.
 
 ## App: Change Language
