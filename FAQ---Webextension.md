@@ -10,8 +10,9 @@ The menu items to open the editor is directly adjacent to the builtin message fi
 
 ### Burger Menu
 
-![image](https://user-images.githubusercontent.com/2531380/90975023-ee741f80-e530-11ea-8281-9dde2df6cce8.png)
 ![image](https://user-images.githubusercontent.com/2531380/90975028-f338d380-e530-11ea-937e-ce0c45dd0ef8.png)
+![image](https://user-images.githubusercontent.com/2531380/90975023-ee741f80-e530-11ea-8281-9dde2df6cce8.png)
+
 
 ## WebExtension: Change Language
 
