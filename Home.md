@@ -4,5 +4,5 @@ Welcome to the Sieve Editor Wiki.
   * [[Capabilities]]
 
   * [[FAQ - Application]]
-  * [[FAQ - Webextension]]
+  * [[FAQ - WebExtension]]
   * [[FAQ - Sieve]]
