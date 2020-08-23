@@ -4,7 +4,14 @@ The WebExtension runs inside Thunderbird. It is limited due to the WebExtension 
 
 The menu items to open the editor is directly adjacent to the builtin message filters.
 
-Which means in the main menu it is located in "Tools -> Sieve Message Filters" while in the Burger Menu you find it in "Message Filters -> Sieve Message Filters".
+Which means in the main menu it is located in "Tools -> Sieve Message Filters" 
+
+![image](https://user-images.githubusercontent.com/2531380/90975023-ee741f80-e530-11ea-8281-9dde2df6cce8.png)
+![image](https://user-images.githubusercontent.com/2531380/90975028-f338d380-e530-11ea-937e-ce0c45dd0ef8.png)
+![image](https://user-images.githubusercontent.com/2531380/90975036-00ee5900-e531-11ea-83cc-73734fdd4021.png)
+
+
+In the Burger Menu you find it in "Message Filters -> Sieve Message Filters".
 
 ## WebExtension: Change Language
 
