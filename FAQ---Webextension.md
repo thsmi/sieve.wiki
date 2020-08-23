@@ -34,3 +34,8 @@ In Thunderbird you need to open the add-on manager. Either via the burger menu o
 
 ![image](https://user-images.githubusercontent.com/53547181/84571294-61f2f700-ad60-11ea-94b9-71fe94db739e.png)
 
+## WebExtension: Logging
+
+Before Thunderbird 68 the logging for WebExtensions was completely screwed up. But they fixed it an now WebExtension will log into the console as before with the legacy addons.
+
+![image](https://user-images.githubusercontent.com/2531380/90975302-4875e480-e533-11ea-9bad-272971dce7a1.png)
