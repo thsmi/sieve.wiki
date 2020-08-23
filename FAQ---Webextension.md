@@ -1,5 +1,3 @@
-# FAQ Webextension
-
 The WebExtension runs inside Thunderbird. It is limited due to the WebExtension policies but also very small as it is used Thunderbird as runtime.
 
 ## WebExtension: Change Language
