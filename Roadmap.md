@@ -1,6 +1,4 @@
-# Roadmap
-
-Thunderbird 68.x was a devastating hit on this addon. And made the inevitable clear, "classic" addons are gone and won't come back.
+Thunderbird 68.x was a devastating hit on this addon. And made the inevitable clear, "classic" and legacy addons are gone and won't come back.
 
 Luckily the [Plan B](https://en.wikipedia.org/wiki/Contingency_plan) - porting the add-on to an Electron based standalone app - worked out quite good. The app is still a bit rough but quite usable.
 
