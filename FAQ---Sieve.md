@@ -4,9 +4,9 @@ Noteworthy information and often asked Questions about the Sieve Filter Language
 
 Occasionally Linux users get confused about the line breaks in sieve script.
 
-Sieve, like in almost all other internet protocols (http, imap, ...), uses a two character newline sequence CRLF. This sequence dates back to DEC and is also used on Windows. Unix/Linux use a single LF mostly due to historic reasons.
+Sieve, like almost all other internet protocols (http, imap, ...), uses a two character newline sequence CRLF. This sequence dates back to DEC and is also used on Windows. Unix/Linux use a single LF mostly due to historic reasons.
 
-[RFC5228](https://tools.ietf.org/html/rfc5228) defines:
+[RFC5228 - Sieve](https://tools.ietf.org/html/rfc5228) defines:
 
 ```
 2.2.  Whitespace
