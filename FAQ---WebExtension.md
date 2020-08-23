@@ -18,14 +18,6 @@ The menu items to open the editor is directly adjacent to the builtin message fi
 ![image](https://user-images.githubusercontent.com/2531380/90986839-28bbdc00-e586-11ea-8fd8-77c1480e7002.png)
 ![image](https://user-images.githubusercontent.com/2531380/90986844-3f623300-e586-11ea-8a86-dc25ba629114.png)
 
-## WebExtension: Change Language
-
-The WebExtension will use Thunderbird's default language.
-
-In case the language is [not supported by the webextension](https://crowdin.com/project/sieve) it will fallback to english.
-
-Thunderbird's default language can be changed in the "Options" select there "Advanced" and locate the "Language" dropdown. Setting languages is only possible on official Thunderbird releases. Nightly version support only en-US.
-
 ## WebExtension: How to install a side loaded WebExtension
 
 Currently the review process for addons.thunderbird.net is extremely slow. It takes several month until an update is listed. Thus you may want to install the addon directly from this repository.
@@ -37,6 +29,14 @@ If you are a Firefox user, you need to right click on the "Thunderbird WebExtens
 In Thunderbird you need to open the add-on manager. Either via the burger menu or via the main menu bar (Tools -> Add-ons). Then just drag the downloaded xpi file into the add-on Manager. You can also select the gear icon in the add-on manager and select "Install add-on from file" as illustrated below.
 
 ![image](https://user-images.githubusercontent.com/53547181/84571294-61f2f700-ad60-11ea-94b9-71fe94db739e.png)
+
+## WebExtension: Change Language
+
+The WebExtension will use Thunderbird's default language.
+
+In case the language is [not supported by the webextension](https://crowdin.com/project/sieve) it will fallback to english.
+
+Thunderbird's default language can be changed in the "Options" select there "Advanced" and locate the "Language" dropdown. Setting languages is only possible on official Thunderbird releases. Nightly version support only en-US.
 
 ## WebExtension: Logging
 
