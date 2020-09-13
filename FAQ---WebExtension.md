@@ -42,6 +42,6 @@ Thunderbird's default language can be changed in the "Options" select there "Adv
 
 ## WebExtension: Logging
 
-Before Thunderbird 68 the logging for WebExtensions was completely screwed up. But they fixed it an now WebExtension will log into the console as before with the legacy addons.
+Before Thunderbird 68 the logging for WebExtensions was completely screwed up or broken. But they fixed it, now WebExtension will log into the error console like the legacy addons used to do.
 
 ![image](https://user-images.githubusercontent.com/2531380/90975302-4875e480-e533-11ea-9bad-272971dce7a1.png)
