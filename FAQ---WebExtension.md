@@ -34,9 +34,11 @@ In Thunderbird you need to open the add-on manager. Either via the burger menu o
 
 The WebExtension will use Thunderbird's default language.
 
-In case the language is [not supported by the webextension](https://crowdin.com/project/sieve) it will fallback to english.
+In case the language is [not supported by the webextension](https://crowdin.com/project/sieve) it will fallback to English.
 
-Thunderbird's default language can be changed in the "Options" select there "Advanced" and locate the "Language" dropdown. Setting languages is only possible on official Thunderbird releases. Nightly version support only en-US.
+Thunderbird's default language can be changed in the "Options" select there "Advanced" and locate the "Language" dropdown. Setting languages is only possible on official Thunderbird releases, nighties support only en-US.
+
+![image](https://user-images.githubusercontent.com/2531380/93018923-d2b1e580-f5d3-11ea-9a62-ee1391ccad3d.png)
 
 ## WebExtension: Logging
 
