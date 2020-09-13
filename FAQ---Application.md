@@ -15,7 +15,7 @@ In case the language is not supported it will fallback to english.
 
 For the full story why you won't find any official macOS releases refer to [Issue #313](https://github.com/thsmi/sieve/issues/313).
 
-The short story: Unless someone standup and contribute tested releases you have two choices. Either use an untested and unsupported nightly build artifact published in the azure cloud. Or Build it on your own.
+The short story: Unless someone standup and contribute tested releases you have two choices. Either use an untested and unsupported nightly build artifact or build it on your own.
 
 ### Nightly Build Artifacts
 
@@ -28,4 +28,4 @@ The build artifacts are a bit hard to discover. First select the build pipeline 
 
 ### Building Artifact
 
-Follow the (build instructions)[https://github.com/thsmi/sieve/blob/master/BUILD.md]. Ensure the prerequisites are satisfied and run `gulp app:package-macos`.
+Follow the [build instructions](https://github.com/thsmi/sieve/blob/master/BUILD.md). Ensure the prerequisites are satisfied and run `gulp app:package-macos`.
