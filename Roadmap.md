@@ -34,4 +34,4 @@ The core has proven to be very stable. Porting from Thunderbird to Electron requ
 
 The graphical sieve editor dramatically improved when the next generation parser landed. And is also in a stable state and works well. It has still minor issues which need to be addressed, but nothing too important.
 
-Refer to [capabilities](capabilities.md) for a complete list of all implemented sieve and manage sieve features.
+Refer to [[capabilities]] for a complete list of all implemented sieve and manage sieve features.
