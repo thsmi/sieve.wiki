@@ -13,12 +13,19 @@ In case the language is not supported it will fallback to english.
 
 ## App: macOS Builds
 
-If you are a macOS user you need to (build)[https://github.com/thsmi/sieve/blob/master/BUILD.md] it on your own. Follow the prerequisites and run `gulp app:package-macos`.
+For the full story why you won't find any official macOS releases refer to [Issue #313](https://github.com/thsmi/sieve/issues/313).
 
-Currently on the Azure Pipeline is commented as it fails in the final packaging step. It is most likely easy to fix. But you need to debug it on a macOS as the very same code works without issues on a windows and linux machine. See [Issue #312](https://github.com/thsmi/sieve/issues/313) for more details.
+The short story: Unless someone standup and contribute tested releases you have two choices. Either use an untested and unsupported nightly build artifact published in the azure cloud. Or Build it on your own.
 
-I don't own a mac, which means I can neither test, debug aw well as support macOS builds.
+### Nightly Build Artifacts
 
-So there won't be any macOS builds unless someone steps up, fixes the build pipeline and provides tested builds for releases.
+You can find the nightly builds here:
+https://dev.azure.com/thsmi/sieve/_build
 
-If you are using Sieve on macOS to manage your mailbox filters, consider contributing.
+The build artifacts are a bit hard to discover. First select the build pipeline macOS. Then the build you want to download. In the builds summary tab there is a field named "published" as illustrated in the following screenshot. Clicking on this will lead you to the artifacts download page.
+
+![image](https://user-images.githubusercontent.com/2531380/82618408-49fddc80-9bd3-11ea-9d37-30bf0461f344.png)
+
+### Building Artifact
+
+Follow the (build instructions)[https://github.com/thsmi/sieve/blob/master/BUILD.md]. Ensure the prerequisites are satisfied and run `gulp app:package-macos`.
