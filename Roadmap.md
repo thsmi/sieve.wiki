@@ -2,7 +2,7 @@ Thunderbird 68.x was a devastating hit on this addon. And made the inevitable cl
 
 Luckily the [Plan B](https://en.wikipedia.org/wiki/Contingency_plan) - porting the add-on to an Electron based standalone app - worked out quite good. The app is still a bit rough but quite usable.
 
-## Status: [Electron App](https://github.com/thsmi/sieve/projects/3)
+## Status: Electron App
 
 [Electron](https://electronjs.org/) is one of the new kids on the block and the new rising star in the JavaScript universe. It is a stripped down Chromium browser bundled with [Node.js](https://nodejs.org/). It supports complex JavaScript APIs with almost no limitation, virtually the sky is the limit. Quite the opposite of [WebExtensions](https://developer.mozilla.org/en-US/Add-ons/WebExtensions).
 
