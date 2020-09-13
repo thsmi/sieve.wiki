@@ -46,6 +46,7 @@ The server may provide additional language extensions to a client. Currently the
 * [Sieve Email Filtering: Vacation Extension](https://tools.ietf.org/rfc/rfc5230.txt)
 * [Sieve Vacation Extension: "Seconds" Parameter](https://tools.ietf.org/rfc/rfc6131.txt)
 * [Sieve Email Filtering: Variables Extension](https://tools.ietf.org/rfc/rfc5229.txt)
+* [Sieve Email Filtering: Invoking External Programs](https://hg.rename-it.nl/pigeonhole-0.2-sieve-pipe/raw-file/tip/doc/rfc/spec-bosch-sieve-pipe.txt)
 
 Keep in mind the server needs to support and actively advertise the extension via the capabilities before it can be used by the client.
 
