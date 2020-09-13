@@ -13,7 +13,7 @@ In case the language is not supported it will fallback to english.
 
 ## App: macOS Builds
 
-If you are a macOS user you need to (build)[BUILD.md] it on your own. Follow the prerequisites and run `gulp app:package-macos`.
+If you are a macOS user you need to (build)[https://github.com/thsmi/sieve/blob/master/BUILD.md] it on your own. Follow the prerequisites and run `gulp app:package-macos`.
 
 Currently on the Azure Pipeline is commented as it fails in the final packaging step. It is most likely easy to fix. But you need to debug it on a macOS as the very same code works without issues on a windows and linux machine. See [Issue #312](https://github.com/thsmi/sieve/issues/313) for more details.
 
