@@ -40,8 +40,13 @@ Thunderbird's default language can be changed in the "Options" select there "Adv
 
 ![image](https://user-images.githubusercontent.com/2531380/93018923-d2b1e580-f5d3-11ea-9a62-ee1391ccad3d.png)
 
-## WebExtension: Logging
+## WebExtension: Logging & Debugging
 
-Before Thunderbird 68 the logging for WebExtensions was completely screwed up or broken. But they fixed it, now WebExtension will log into the error console like the legacy addons used to do.
+Enable debugging for the account to be analyzed. You to this by opening the settings tab and clicking on debug.
+![debugging](https://user-images.githubusercontent.com/2531380/97083511-ead44600-1610-11eb-89f7-1746c02b6722.png)
+
+Request, Responses as well as the Raw Dump, contain confidential data like your credentials. Be sure to obfuscate them before uploading the log.
+
+The logs can be found in the error console. Before Thunderbird 68 the logging for WebExtensions was completely screwed up or broken. But they fixed it, now WebExtension will log into the error console like the legacy addons used to do.
 
 ![image](https://user-images.githubusercontent.com/2531380/90975302-4875e480-e533-11ea-9bad-272971dce7a1.png)
