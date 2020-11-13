@@ -10,7 +10,7 @@ The protocol itself is specified in:
 Currently supported authentication mechanisms are:
 * SASL CRAM MD5
 * SASL Login
-* SASL Plain
+* [SASL Plain](https://tools.ietf.org/html/rfc4616)
 * [SASL SCRAM SHA1](https://tools.ietf.org/html/rfc5802)
 * [SASL SCRAM SHA256](https://tools.ietf.org/html/rfc7677)
 
