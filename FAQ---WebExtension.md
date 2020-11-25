@@ -1,4 +1,4 @@
-The WebExtension runs inside Thunderbird. It is limited due to the WebExtension policies but also very small as it is used Thunderbird as runtime.
+The WebExtension runs inside Thunderbird. It is limited due to the WebExtension policies, but also very small as it is uses Thunderbird as runtime.
 
 ## WebExtension: How to start
 
