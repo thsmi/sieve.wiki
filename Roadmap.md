@@ -16,7 +16,7 @@ Unexpected things happen time by time. The Thunderbird guys decided to remove a 
 
 But this limitation was lifted. Which basically brings back lots of the flexibility of classic legacy addons and made porting the app back to a WebExtension possible.
 
-But there are still lost of ifs an whens. Especially the future of "WebExtension Experiments" is undefined. 
+But there are still lots of ifs and whens. Especially the future of "WebExtension Experiments" is undefined. 
 But in case the experiments go, the add-on will be also dead.
 
 ## Status: Web Application
