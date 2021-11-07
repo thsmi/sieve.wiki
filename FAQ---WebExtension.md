@@ -1,6 +1,6 @@
 The WebExtension runs inside Thunderbird. It is limited due to the WebExtension policies, but also very small as it is uses Thunderbird as runtime.
 
-## WebExtension: How to start
+## How to start
 
 The menu items to open the editor is directly adjacent to the builtin message filters.
 
