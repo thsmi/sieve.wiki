@@ -18,7 +18,7 @@ The menu items to open the editor is directly adjacent to the builtin message fi
 ![image](https://user-images.githubusercontent.com/2531380/90986839-28bbdc00-e586-11ea-8fd8-77c1480e7002.png)
 ![image](https://user-images.githubusercontent.com/2531380/90986844-3f623300-e586-11ea-8a86-dc25ba629114.png)
 
-## WebExtension: How to install a side loaded WebExtension
+## How to install a side loaded WebExtension
 
 Currently the review process for addons.thunderbird.net is extremely slow. It takes several month until an update is listed. Thus you may want to install the addon directly from this repository.
 
@@ -30,7 +30,7 @@ In Thunderbird you need to open the add-on manager. Either via the burger menu o
 
 ![image](https://user-images.githubusercontent.com/53547181/84571294-61f2f700-ad60-11ea-94b9-71fe94db739e.png)
 
-## WebExtension: Change Language
+## Change Language
 
 The WebExtension will use Thunderbird's default language.
 
@@ -40,7 +40,7 @@ Thunderbird's default language can be changed in the "Options" select there "Adv
 
 ![image](https://user-images.githubusercontent.com/2531380/93018923-d2b1e580-f5d3-11ea-9a62-ee1391ccad3d.png)
 
-## WebExtension: Logging & Debugging
+## Logging & Debugging
 
 Enable debugging for the account to be analyzed. You to this by opening the settings tab and clicking on debug.
 ![debugging](https://user-images.githubusercontent.com/2531380/97083511-ead44600-1610-11eb-89f7-1746c02b6722.png)
@@ -50,3 +50,7 @@ Request, Responses as well as the Raw Dump, contain confidential data like your 
 The logs can be found in the error console. Before Thunderbird 68 the logging for WebExtensions was completely screwed up or broken. But they fixed it, now WebExtension will log into the error console like the legacy addons used to do.
 
 ![image](https://user-images.githubusercontent.com/2531380/90975302-4875e480-e533-11ea-9bad-272971dce7a1.png)
+
+## Only Secure connection
+
+The webextension always uses a secure and encrypted connection and there is no option to turn this off. This is a hard required by [Mozilla's addon policies](https://extensionworkshop.com/documentation/publish/add-on-policies/) which state "Add-ons must use encryption when transporting data remotely".
