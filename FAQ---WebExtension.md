@@ -54,3 +54,5 @@ The logs can be found in the error console. Before Thunderbird 68 the logging fo
 ## Only Secure connection
 
 The webextension always uses a secure and encrypted connection and there is no option to turn this off. This is a hard required by [Mozilla's addon policies](https://extensionworkshop.com/documentation/publish/add-on-policies/) which state "Add-ons must use encryption when transporting data remotely".
+
+If you need to connect to an non secured server use the standalone application this does not have this limitation.
