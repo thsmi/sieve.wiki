@@ -8,11 +8,12 @@ The protocol itself is specified in:
 * [A Protocol for Remotely Managing Sieve Scripts (RFC 5804)](https://wiki.tools.ietf.org/html/rfc5804).
 
 Currently supported authentication mechanisms are:
-* SASL CRAM MD5
-* SASL Login
 * [SASL Plain](https://tools.ietf.org/html/rfc4616)
 * [SASL SCRAM SHA1](https://tools.ietf.org/html/rfc5802)
 * [SASL SCRAM SHA256](https://tools.ietf.org/html/rfc7677)
+* [SASL SCRAM SHA512](https://tools.ietf.org/html/rfc7677)
+* SASL Login - Deprecated
+* ~SASL CRAM MD5~ - [Deprecated](https://www.gnu.org/software/gsasl/manual/html_node/CRAM_002dMD5.html) and removed since in 0.6.0
 
 Other authentication mechanisms may be added by request.
 
