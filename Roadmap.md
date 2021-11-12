@@ -1,30 +1,30 @@
 Thunderbird 68.x was a devastating hit on this addon. And made the inevitable clear, "classic" and legacy addons are gone and won't come back.
 
-Luckily the [Plan B](https://en.wikipedia.org/wiki/Contingency_plan) - porting the add-on to an Electron based standalone app - worked out quite good. The app is still a bit rough but quite usable.
+Luckily the [Plan B](https://en.wikipedia.org/wiki/Contingency_plan) - porting the add-on to an Electron based standalone app - worked out quite good and the app has shown to be very stable.
 
 ## Status: Electron App
 
-[Electron](https://electronjs.org/) is one of the new kids on the block and the new rising star in the JavaScript universe. It is a stripped down Chromium browser bundled with [Node.js](https://nodejs.org/). It supports complex JavaScript APIs with almost no limitation, virtually the sky is the limit. Quite the opposite of [WebExtensions](https://developer.mozilla.org/en-US/Add-ons/WebExtensions).
+[Electron](https://electronjs.org/) was one of the new kids on the block and the new rising star in the JavaScript universe. It is now widely used in various application. You have most likely used Electron based applications without knowing it.
 
-You have most likely already used Electron based applications without knowing it. They are more common than you think.
+Technically it is a stripped down Chromium browser bundled with [Node.js](https://nodejs.org/). It supports complex JavaScript APIs with almost no limitation, virtually the sky is the limit. Quite the opposite of [WebExtensions](https://developer.mozilla.org/en-US/Add-ons/WebExtensions). 
 
-All basic functionally is ported from the classic Thunderbird add-on. Parity with the legacy addon has been reached.
+All basic functionally is ported from the classic Thunderbird add-on. Parity with the legacy addon has been reached. And it is the development target for new features.
 
 ## Status: Thunderbird WebExtension
 
-Unexpected things happen time by time. The Thunderbird guys decided to remove a very silly WebExtension limitation. Until recently so called "WebExtension Experiments" could only be used on developer and nightly builds.
+Back in 2019/2020 it looked as if a Thunderbird add-on would be dead. Porting to a WebExtension was not possible because of a very silly WebExtension limitation which was posed only for strange political reasons. But unexpected things happen time by time. The Thunderbird guys decided to removed this limitation and now "WebExtension Experiments" are available in in release builds and not only in developer or nightly builds.
 
-But this limitation was lifted. Which basically brings back lots of the flexibility of classic legacy addons and made porting the app back to a WebExtension possible.
+This change brings back lots of the flexibility of classic legacy add-ons and made porting the app back to a WebExtension possible.
 
-But there are still lots of ifs and whens. Especially the future of "WebExtension Experiments" is undefined. 
-But in case the experiments go, the add-on will be also dead.
+But there are still lots of ifs and whens. Especially the future of "WebExtension Experiments" is still very undefined. They are announced to be turned of somewhere in the future. But this is honestly getting more and more unlikely as too many WebExtension depend upon them. But in case the experiments go, the add-on will be also dead.
+
+The WebExtension is far way from parity with the old add-on and will never reach parity.
 
 ## Status: Web Application
 
-All of the UI is HTML5 and runs inside a Webbrowser, only the communication with the Sieve Server is a Runtime specific implementation as Browser have no standardized way to create non http connections.
+Moving to Electron meant all of the UI was converted to HTML5 and vanilla JavaScript. Thus all of the UI runs perfectly inside a Webbrowser. Only the communication with the Sieve Server can not be implemented, because Browser offer no mechanisms to create non http connections.
 
-So I started experimenting an wrapping a sieve connection into a websocket connection. This allows the Sieve Client to be run inside a browser.
-It is still in a very early stage.
+So I started experimenting, wrote a small proxy which wraps a sieve connection into a websocket connection. This allows the Sieve Client to be run inside a browser. The first version is released but it is still in a very early stage.
 
 ## Status: Core
 
