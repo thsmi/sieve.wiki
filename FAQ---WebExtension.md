@@ -51,8 +51,18 @@ The logs can be found in the error console. Before Thunderbird 68 the logging fo
 
 ![image](https://user-images.githubusercontent.com/2531380/90975302-4875e480-e533-11ea-9bad-272971dce7a1.png)
 
-## Only Secure connection
+## Secure connection
 
 The webextension always uses a secure and encrypted connection and there is no option to turn this off. This is a hard required by [Mozilla's addon policies](https://extensionworkshop.com/documentation/publish/add-on-policies/) which state "Add-ons must use encryption when transporting data remotely".
 
 If you need to connect to an non secured server use the standalone application this does not have this limitation.
+
+## Unrestricted Permissions
+
+Thunderbird's [help/support page](https://support.mozilla.org/en-US/kb/permission-request-messages-thunderbird-extensions#w_have-full-unrestricted-access-to-thunderbird-and-your-computer) writes the following:
+
+"The extension is using an older technology and has full access to Thunderbird’s internal APIs and does not need to request individual permissions. **Up to Thunderbird 68 almost every add-on had this unrestricted access without specifically asking for it. Add-ons request this permission, as long as the new permission based API system does not yet offer the functionality they need.**"
+
+This means in short, Thunderbird's permission system is inherited from Firefox and is basically a square cow fitted into a round hole. It is too single minded ,that it will ever have a chance to fly with a mail client.
+
+The long version is, currently Thunderbird WebExtension API does not offer any API for TCP Sockets, and it is unlikely to change in the future. So the only chance for the WebExtension is to stick with the internal API. And the internal APIs is exactly what the legacy add-on used for the last one and a half decade. So technically nothing changed from the permission side.
