@@ -66,3 +66,13 @@ Thunderbird's [help/support page](https://support.mozilla.org/en-US/kb/permissio
 This means in short, Thunderbird's permission system is inherited from Firefox and is basically a square cow fitted into a round hole. It is too single minded ,that it will ever have a chance to fly with a mail client.
 
 The long version is, currently Thunderbird WebExtension API does not offer any API for TCP Sockets, and it is unlikely to change in the future. So the only chance for the WebExtension is to stick with the internal API. And the internal APIs is exactly what the legacy add-on used for the last one and a half decade. So technically nothing changed from the permission side.
+
+## Settings
+
+WebExtensions are technically and politically limited compared to classic addons. Thus they will never be able to reach feature parity with the app or the legacy addon.
+
+For example WebExtension do not provide any kind of a usable and reliable preference system. There are workaround but all are hacky. And it easily happens that you loose all the settings upon an extension update.
+
+Thus the hostname and username is read from the mail account. This happens exactly once when the addon is loaded/started. The port is hard coded to the default one specified in the RFC. TLS is set to forced, because Mozilla's addon policies require WebExtension to communicate only over encrypted channels, otherwise they will fail when being reviewed. 
+
+If you need to configure a custom port, just use the standalone application. It has full feature parity with the legacy add-on and allows you to freely configure the settings.
