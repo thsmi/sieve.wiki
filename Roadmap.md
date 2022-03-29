@@ -18,11 +18,11 @@ This change brings back lots of the flexibility of classic legacy add-ons and ma
 
 But there are still lots of ifs and whens. Especially the future of "WebExtension Experiments" is still very undefined. They are announced to be turned of somewhere in the future. But this is honestly getting more and more unlikely as too many WebExtension depend upon them. But in case the experiments go, the add-on will be also dead.
 
-The WebExtension is far way from parity with the old add-on and will never reach parity.
+The WebExtension is far way from parity with the old add-on or the application and will never reach parity.
 
 ## Status: Web Application
 
-Moving to Electron meant all of the UI was converted to HTML5 and vanilla JavaScript. Thus all of the UI runs perfectly inside a Webbrowser. Only the communication with the Sieve Server can not be implemented, because Browser offer no mechanisms to create non http connections.
+Moving to Electron meant all of the UI was converted to HTML5 and vanilla JavaScript. Thus all of the UI runs perfectly inside a Web browser. Only the communication with the Sieve Server can not be implemented, because Browser offer no mechanisms to create non http connections.
 
 So I started experimenting, wrote a small proxy which wraps a sieve connection into a websocket connection. This allows the Sieve Client to be run inside a browser. The first version is released but it is still in a very early stage.
 
