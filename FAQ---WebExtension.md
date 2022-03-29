@@ -20,9 +20,9 @@ The menu items to open the editor is directly adjacent to the builtin message fi
 
 ## How to install a side loaded WebExtension
 
-Currently the review process for addons.thunderbird.net is extremely slow. It takes several month until an update is listed. Thus you may want to install the addon directly from this repository.
+You can install the addon directly from this repository e.g. to test a nightly build.
 
-Download the latest release from the [releases section](https://github.com/thsmi/sieve/releases).
+Download the desired build from azure or in case it is a release from the [releases section](https://github.com/thsmi/sieve/releases).
 
 If you are a Firefox user, you need to right click on the "Thunderbird WebExtension" link and select "Save Link As" otherwise Firefox tries to install the WebExtension into your browser and ends with an error message.
 
@@ -53,7 +53,7 @@ The logs can be found in the error console. Before Thunderbird 68 the logging fo
 
 ## Secure connection
 
-The webextension always uses a secure and encrypted connection and there is no option to turn this off. This is a hard required by [Mozilla's addon policies](https://extensionworkshop.com/documentation/publish/add-on-policies/) which state "Add-ons must use encryption when transporting data remotely".
+The WebExtension always uses a secure and encrypted connection and there is no option to turn this off. This is a hard required by [Mozilla's addon policies](https://extensionworkshop.com/documentation/publish/add-on-policies/) which state "Add-ons must use encryption when transporting data remotely".
 
 If you need to connect to an non secured server use the standalone application this does not have this limitation.
 
@@ -63,7 +63,7 @@ Thunderbird's [help/support page](https://support.mozilla.org/en-US/kb/permissio
 
 "The extension is using an older technology and has full access to Thunderbird’s internal APIs and does not need to request individual permissions. **Up to Thunderbird 68 almost every add-on had this unrestricted access without specifically asking for it. Add-ons request this permission, as long as the new permission based API system does not yet offer the functionality they need.**"
 
-This means in short, Thunderbird's permission system is inherited from Firefox and is basically a square cow fitted into a round hole. It is too single minded ,that it will ever have a chance to fly with a mail client.
+This means in short, Thunderbird's permission system is inherited from Firefox and is basically a square cow fitted into a round hole. It is too single minded, that it will ever have a chance to fly with a mail client.
 
 The long version is, currently Thunderbird WebExtension API does not offer any API for TCP Sockets, and it is unlikely to change in the future. So the only chance for the WebExtension is to stick with the internal API. And the internal APIs is exactly what the legacy add-on used for the last one and a half decade. So technically nothing changed from the permission side.
 
