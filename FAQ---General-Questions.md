@@ -3,13 +3,33 @@
 You can find the nightly builds here:
 https://dev.azure.com/thsmi/sieve/_build
 
-The build artifacts are a bit hard to discover. First select the build pipeline windows, linux, webextensions or macOS. Then the build you want to download. In the builds summary tab there is a field named "published" as illustrated in the following screenshot. Clicking on this will lead you to the artifacts download page.
+The build artifacts are a bit hard to discover. You can manually navigate through azure's web UI, by first select the build pipeline windows, linux, webextensions or macOS and then the build.
+
+But instead you can also use the green check mark behind a commit.
+
+For the latest build from he head, you find the check mark directly on landing page in the header:
+![image](https://user-images.githubusercontent.com/2531380/180604555-1fd54645-a189-4799-9ec8-535270766471.png)
+
+In case you want a specific commit e.g. from a a pull request you find it right there:
+
+![image](https://user-images.githubusercontent.com/2531380/180604606-bcf9e98e-6896-474b-86e4-12b50d74ac34.png)
+
+Clicking on this check mark will open the following dialog:
+
+![image](https://user-images.githubusercontent.com/2531380/180604870-94f76173-b38c-4fea-97ec-22b49682c3d5.png)
+
+Locate there the desired build variant and click on `Details`, this will open a new tab.
+
+In this tab click on `View more details on Azure Pipelines`, which can be easily overseen:
+![image](https://user-images.githubusercontent.com/2531380/180604949-edb3a502-132e-4601-ba4a-62617e3cf7ce.png)
+
+It leads you directly to the build on azure pipelines. In the builds summary there is a field named `published` as illustrated below. A click on it will bring you to the downloads.
 
 ![image](https://user-images.githubusercontent.com/2531380/82618408-49fddc80-9bd3-11ea-9d37-30bf0461f344.png)
 
-On the Published page move the mouse over the name, click on the three dots and chose _Download artifacts_.
+On the Published page move the mouse over the name, click on the three dots and chose `Download artifacts`.
 
-![](https://raw.githubusercontent.com/readonly24/images/main/2021-09-29_100628.png)
+![image](https://raw.githubusercontent.com/readonly24/images/main/2021-09-29_100628.png)
 
 ## Webhoster Supporting Sieve
 
