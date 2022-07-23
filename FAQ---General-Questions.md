@@ -40,11 +40,12 @@ The plain text editor is based on [CodeMirror](https://codemirror.net/) and thus
 * The "indentation policy" which character should be used for indentation
 * The "tab width" describes how many "spaces" should be used to display a tab.
 
-A common mistake is when using the indentation policy tabs is setting both the "tab width" and the "indentation width" to the same value. When using tabs as indentation you typically want the "indentation width" to be 1 or 2 and the "tab width" 4 or respectively 2.
+A common mistake is using the "indentation policy tabs" and setting both the "tab width" and the "indentation width" to the same value. 
 
-Example: You set the both widths to four and the policy to tabs, then an indentation will be 4 tabs characters and each of them is be rendered with an equivalent width of 4 spaces. Thus you end-up with the equivalent width of 16 spaces.
+Example: Both widths are set to four and the policy to tabs. Then each indentation will be 4 tabs characters and each of them is be rendered with an equivalent width of 4 spaces. Thus you end-up with the equivalent width of 16 spaces. Which is most likely not your intention. Instead you wanted the "indentation width" to be 1 tab character with an "tab width" of 4 spaces. So that you endup with an equivalent width of 4 spaces.
 
-In case you use spaces as indentation policy and set both width to four then each indentation will be made of four space characters at the same time tabs are rendered with an equivalent with of four spaces.
+In case you use spaces as indentation policy everything is straight forward.
+Example: Both widths are set to four and the policy to spaces. Then each indentation will be made of four space characters, at the same time tabs are rendered with an equivalent with of four spaces.
 
 ## Webhoster Supporting Sieve
 
