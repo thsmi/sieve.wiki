@@ -31,6 +31,21 @@ On the Published page move the mouse over the name, click on the three dots and 
 
 ![image](https://raw.githubusercontent.com/readonly24/images/main/2021-09-29_100628.png)
 
+
+## Indentation Settings
+
+The plain text editor is based on [CodeMirror](https://codemirror.net/) and thus the indentation settings a bit an non-intuitive.
+
+* The "indentation width" describes how many indentation characters should be used.
+* The "indentation policy" which character should be used for indentation
+* The "tab width" describes how many "spaces" should be used to display a tab.
+
+A common mistake is when using the indentation policy tabs is setting both the "tab width" and the "indentation width" to the same value. When using tabs as indentation you typically want the "indentation width" to be 1 or 2 and the "tab width" 4 or respectively 2.
+
+Example: You set the both widths to four and the policy to tabs, then an indentation will be 4 tabs characters and each of them is be rendered with an equivalent width of 4 spaces. Thus you end-up with the equivalent width of 16 spaces.
+
+In case you use spaces as indentation policy and set both width to four then each indentation will be made of four space characters at the same time tabs are rendered with an equivalent with of four spaces.
+
 ## Webhoster Supporting Sieve
 
 If you are looking for a reliable webhoster which supports Sieve, then I can suggest for Europe [netcup](https://www.netcup.eu/).
