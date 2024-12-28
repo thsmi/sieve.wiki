@@ -1,5 +1,13 @@
 The application is based upon electron. It is standalone and ships with a JavaScript runtime as well as a Chrome browser. This makes it large but also removes all dependencies. It is completely independent from Thunderbird.
 
+## App: Secrets/Safe Storage
+
+The app is based on Electron, which is in turn based on Chromium. Thus it uses the so called [safeStorage](https://www.electronjs.org/de/docs/latest/api/safe-storage) to store passwords. It is basically the very same mechanism used in a chromium browsers. 
+
+This means the actual level of security depends on your operating system's wallet configuration, but don't expect it to be overly strong. For in-depth information refer to the [safeStorage](https://www.electronjs.org/de/docs/latest/api/safe-storage) documentation. It lists well known limitation and corner cases. And don't forget to check your operating system's wallet configuration.
+
+More details how the safe storage is use in the app can be found in [Ticket #202](https://github.com/thsmi/sieve/issues/202#issuecomment-2558106762)
+
 ## App: Logging and debugging
 
 In case you ran into a glitch or error, check the error console and try to record a log. This is the only option to track down a bug.
@@ -47,3 +55,4 @@ The build artifacts are a bit hard to discover. First select the build pipeline 
 ### Building Artifact
 
 Follow the [build instructions](https://github.com/thsmi/sieve/blob/master/BUILD.md). Ensure the prerequisites are satisfied and run `gulp app:package-macos`.
+
